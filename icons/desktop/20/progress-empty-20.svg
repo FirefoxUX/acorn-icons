@@ -1,10 +1,6 @@
-<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g clip-path="url(#clip0_30473_1086)">
-<path d="M10 0C15.5228 0 20 4.47715 20 10C20 15.5228 15.5228 20 10 20C4.47715 20 0 15.5228 0 10C0 4.47715 4.47715 0 10 0ZM10.875 9.125C10.875 9.608 10.483 10 10 10C9.517 10 9.125 9.608 9.125 9.125V1.79688C4.98006 2.23389 1.75 5.73924 1.75 10C1.75 14.5563 5.44365 18.25 10 18.25C14.5563 18.25 18.25 14.5563 18.25 10C18.25 5.73924 15.0199 2.23389 10.875 1.79688V9.125Z" fill-rule="evenodd" clip-rule="evenodd" fill="black"/>
-</g>
-<defs>
-<clipPath id="clip0_30473_1086">
-<rect width="20" height="20" fill="white"/>
-</clipPath>
-</defs>
+<!-- This Source Code Form is subject to the terms of the Mozilla Public
+   - License, v. 2.0. If a copy of the MPL was not distributed with this
+   - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="context-fill" fill-opacity="context-fill-opacity" viewBox="0 0 20 20">
+    <path fill-rule="evenodd" d="M10 0c5.523 0 10 4.477 10 10s-4.477 10-10 10S0 15.523 0 10 4.477 0 10 0m.875 9.125a.875.875 0 0 1-1.75 0V1.797a8.25 8.25 0 1 0 1.75 0z" clip-rule="evenodd" />
 </svg>
