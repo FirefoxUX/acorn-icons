@@ -1,3 +1,6 @@
-<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M7.58008 1.01556C8.91749 -0.338521 11.0825 -0.338521 12.4199 1.01556C13.5976 2.20689 15.1548 3.8989 16.4229 5.68939C17.6589 7.4348 18.75 9.4492 18.75 11.248C18.7499 16.081 14.8324 19.9999 10 19.9999C5.16757 19.9999 1.25006 16.081 1.25 11.248C1.25 9.4492 2.34107 7.4348 3.57715 5.68939C4.84516 3.8989 6.40243 2.20689 7.58008 1.01556Z" fill="black"/>
+<!-- This Source Code Form is subject to the terms of the Mozilla Public
+   - License, v. 2.0. If a copy of the MPL was not distributed with this
+   - file, You can obtain one at http://mozilla.org/MPL/2.0/. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="context-fill" fill-opacity="context-fill-opacity" viewBox="0 0 20 20">
+    <path d="M7.58 1.016a3.39 3.39 0 0 1 4.84 0c1.178 1.19 2.735 2.883 4.003 4.673 1.236 1.746 2.327 3.76 2.327 5.559A8.75 8.75 0 0 1 10 20a8.75 8.75 0 0 1-8.75-8.752c0-1.799 1.091-3.813 2.327-5.559C4.845 3.9 6.402 2.207 7.58 1.016" />
 </svg>
